@@ -1,0 +1,15 @@
+#langs
+dotnet-sdk-9.0
+dotnet-sdk-10.0
+rust
+go
+gcc 
+clang
+lua
+luajit
+luarocks
+nodejs
+#editor
+neovim
+#
+tmux

@@ -1,11 +1,58 @@
+#terminal emul
 alacritty
 kitty
+#browsers
 firefox
 chromium
+# Archive utilities
+gzip
+p7zip
+unrar
+zip
+unzip
+xarchiver
+# System monitors
 htop
 btop
-obs-studio
-neovim
-obsidian
-telegram-desktop
-
+# File manager
+yazi
+# PDF/DJVU/EPUB reader
+zathura
+# DJVU plugin
+zathura-djvu
+# PDF plugin
+zathura-pdf-mupdf
+# Application launcher + plugins
+rofi
+# Calculator plugin for rofi
+rofi-calc
+# Emoji plugin for rofi
+rofi-emoji
+# Volume control GUI
+pavucontrol
+# Office suite
+libreoffice
+# Directory tree viewer
+tree
+# Media conversion tool
+ffmpeg
+# Status bar
+polybar
+# Clipboard tool
+xclip
+# Intel CPU microcode
+intel-ucode
+# Network utility set
+gnu-netcat
+# USB utilities
+usbutils
+# Fonts
+ttf-jetbrains-mono
+ttf-jetbrains-mono-nerd
+ttf-icomoon-feather
+ttf-iosevka-nerd
+#Video player
+vlc 
+vlc-plugin-ffmpeg
+#spotify
+spotify-launcher

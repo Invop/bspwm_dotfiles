@@ -53,9 +53,9 @@ install_packages() {
 
         # Select correct command
         if [[ "$installer" == "pacman" ]]; then
-            sudo pacman -S --noconfirm "$pkg"
+            sudo pacman -S --noconfirm --needed  "$pkg"
         else
-            yay -S --noconfirm "$pkg"
+            yay -S --noconfirm --needed  "$pkg"
         fi
 
         log_success "Installed $name: $pkg"
@@ -76,35 +76,22 @@ install_dev_packages() {
 }
 
 
-create_default_directories() {
-    log_success "Creating default folders..."
-    mkdir -p $HOME/.config
-    mkdir -p $HOME/Videos $HOME/Documents $HOME/Downloads $HOME/Music
-}
+
 
 
 log_info "Starting system setup..."
-
-# 1) Dotfiles
-if ask "1) Install all dotfiles?"; then
-    create_default_directories
-fi
-
-# 2) Update Arch system
-if ask "2) Update Arch database (pacman -Syu)?"; then
+if ask "1) Update system packages (pacman -Syu)?"; then
     log_success "Updating system..."
     sudo pacman -Syu
 fi
 
-# 3) BSPWM dependencies
-if ask "3) Install BSPWM dependencies (pacman + AUR)?"; then
+if ask "2) Install required packages (pacman + AUR)?"; then
     install_pacman_packages
     install_aur_packages
 fi
 
-# 4) Dev dependencies
-if ask "4) Install developer dependencies?"; then
+if ask "3) Install developer tools and libraries?"; then
     install_dev_packages
 fi
-
 log_success "Setup complete!"
+
